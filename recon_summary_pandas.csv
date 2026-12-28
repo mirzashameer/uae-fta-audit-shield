@@ -1,0 +1,4 @@
+recon_status,entry_count,total_ledger_aed,total_bank_aed,total_variance_aed
+MATCHED,2,429500.0,429500.0,0.0
+UNSETTLED / MISSING,2,34500.0,0.0,34500.0
+VARIANCE_REVIEW,1,12000.0,11850.0,150.0
